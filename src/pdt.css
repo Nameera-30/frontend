@@ -1,0 +1,28 @@
+.bg {
+    background-color: #d2775c;
+    width: 400px;
+    height: 600px;
+    margin-top:80px;
+}
+
+.box {
+    position:relative;
+    background-color: #591717;
+    width: 250px;
+    height: 250px;
+    bottom: 700px;
+    margin-left:70px;
+    margin-top: 30px;
+    box-shadow: 0px 0px 10px 5px #000000;
+
+}
+
+.txtBx {
+    color:#d2775c;
+    font-size: 50px;
+    text-align:center;
+    align-content:center;
+    bottom: 850px;
+    font-family: 'playfair display', serif;
+
+}

@@ -1,0 +1,18 @@
+.parent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(18, 147, 194);
+  padding: 10px 20px;
+  border-radius: 20px;
+  box-shadow: 0 8px 12px #c05bde;
+}
+
+.Link {
+  display: flex;
+  gap: 40px;
+}
+
+.links {
+  cursor: pointer;
+}
